@@ -1,0 +1,6 @@
+{
+  "string": [
+    { "name": "MainAbility_desc", "value": "Log timestamped events" },
+    { "name": "MainAbility_label", "value": "Ticked" }
+  ]
+}

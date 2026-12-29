@@ -1,0 +1,8 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "ticked-watch",
+  "version": "1.0.0",
+  "description": "Event logger for Huawei Lite Wearable watches (Watch D2)",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}

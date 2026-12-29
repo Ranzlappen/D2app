@@ -69,3 +69,18 @@ jobs:
           path: |
             **/*.hap
           if-no-files-found: error
+
+      # Separate hvigor project (Lite Wearable, FA model). It pins the same
+      # hvigor version, so it reuses the install made by the build above.
+      - name: Build Ticked Watch HAP (debug)
+        working-directory: ticked-watch
+        run: |
+          ln -s ../../hvigor/node_modules hvigor/node_modules
+          ./hvigorw assembleHap -p buildMode=debug --no-daemon
+
+      - name: Upload Ticked Watch HAP artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ticked-watch-hap
+          path: ticked-watch/entry/build/**/*.hap
+          if-no-files-found: error

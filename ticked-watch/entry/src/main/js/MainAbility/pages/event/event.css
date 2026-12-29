@@ -1,0 +1,67 @@
+.page {
+  width: 408px;
+  height: 480px;
+  flex-direction: column;
+  align-items: center;
+  background-color: #000000;
+}
+.list {
+  width: 360px;
+  height: 480px;
+}
+.head {
+  width: 360px;
+  height: 130px;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.label {
+  width: 360px;
+  height: 52px;
+  font-size: 38px;
+  text-align: center;
+  color: #ffffff;
+}
+.when {
+  width: 360px;
+  height: 48px;
+  font-size: 26px;
+  text-align: center;
+  color: #8b949e;
+}
+.chip-row {
+  width: 360px;
+  height: 76px;
+  justify-content: space-between;
+  align-items: center;
+}
+.chip {
+  width: 174px;
+  height: 64px;
+  border-radius: 32px;
+  font-size: 28px;
+  color: #ffffff;
+  background-color: #2a2a2a;
+}
+.action-row {
+  width: 360px;
+  height: 84px;
+  justify-content: center;
+  align-items: center;
+}
+.delete {
+  width: 280px;
+  height: 68px;
+  border-radius: 34px;
+  font-size: 28px;
+  color: #ffffff;
+  background-color: #8e1519;
+}
+.back {
+  width: 280px;
+  height: 68px;
+  border-radius: 34px;
+  font-size: 28px;
+  color: #ffffff;
+  background-color: #2a2a2a;
+}

@@ -4,6 +4,9 @@ A custom HarmonyOS wearable app for the **Huawei Watch D2**: live digital clock,
 
 Built with ArkTS/ArkUI (Stage model, API 12) and hvigor. GitHub Actions builds an installable `.hap` on every push and PR — no local SDK required.
 
+> [!IMPORTANT]
+> Huawei classes the Watch D2 as a **Lite Wearable**, which runs JS/HML apps and not ArkTS apps like this one. D2 Prototype is therefore not expected to install on it. The app that targets the Watch D2 is **[Ticked Watch](ticked-watch/README.md)**, a one-tap event logger in `ticked-watch/`.
+
 ## Quickstart
 
 **Just want the app on your watch?**
@@ -37,6 +40,7 @@ entry/src/main/ets/
 ├── entryability/          # App lifecycle (UIAbility)
 ├── pages/                 # ArkUI pages — UI only
 └── common/                # Pure logic + permission helper — unit-tested
+ticked-watch/              # Separate Lite Wearable app: event logger for the Watch D2
 tests/unit/                # Node-run unit tests
 docs/                      # Documentation
 .github/                   # CI workflows + shared setup action + templates

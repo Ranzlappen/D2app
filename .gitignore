@@ -8,3 +8,11 @@
 *.app
 local.properties
 oh-package-lock.json5
+
+# ticked-watch (separate hvigor project)
+/ticked-watch/.hvigor
+/ticked-watch/build
+/ticked-watch/entry/build
+/ticked-watch/hvigor/node_modules
+/ticked-watch/hvigor/package.json
+/ticked-watch/hvigor/package-lock.json

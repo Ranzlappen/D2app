@@ -1,0 +1,21 @@
+<div class="page" onswipe="onSwipe">
+  <list class="list" ref="list">
+    <list-item class="head">
+      <text class="summary">{{summary}}</text>
+    </list-item>
+    <list-item class="log-row">
+      <input class="log" type="button" value="{{logText}}" onclick="logPlain"></input>
+    </list-item>
+    <list-item class="chip-row" for="{{chips}}" tid="id">
+      <input class="chip" type="button" value="{{$item.a}}" onclick="logLabel($item.a)"></input>
+      <input class="chip" if="{{$item.b}}" type="button" value="{{$item.b}}" onclick="logLabel($item.b)"></input>
+    </list-item>
+    <list-item class="event" for="{{rows}}" tid="id" onclick="openEvent($item.id)">
+      <text class="event-label">{{$item.label}}</text>
+      <text class="event-when">{{$item.when}}</text>
+    </list-item>
+    <list-item class="more-row" if="{{pagerText}}">
+      <input class="more" type="button" value="{{pagerText}}" onclick="turnPage"></input>
+    </list-item>
+  </list>
+</div>

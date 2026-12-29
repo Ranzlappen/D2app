@@ -1,0 +1,18 @@
+<div class="page" onswipe="onSwipe">
+  <list class="list" ref="list">
+    <list-item class="head">
+      <text class="label">{{label}}</text>
+      <text class="when">{{when}}</text>
+    </list-item>
+    <list-item class="chip-row" for="{{chips}}" tid="id">
+      <input class="chip" type="button" value="{{$item.a}}" onclick="setLabel($item.a)"></input>
+      <input class="chip" if="{{$item.b}}" type="button" value="{{$item.b}}" onclick="setLabel($item.b)"></input>
+    </list-item>
+    <list-item class="action-row">
+      <input class="delete" type="button" value="{{deleteText}}" onclick="onDelete"></input>
+    </list-item>
+    <list-item class="action-row">
+      <input class="back" type="button" value="Back" onclick="goBack"></input>
+    </list-item>
+  </list>
+</div>

@@ -6,6 +6,8 @@ Guidance for AI agents (and new contributors) working in this repository.
 
 D2 Prototype — a HarmonyOS/OpenHarmony **wearable** app for the Huawei Watch D2. ArkTS + ArkUI, Stage model, API 12, built with hvigor. There are **no ohpm dependencies**; the only pinned tooling is hvigor 5.3.3 in `hvigor/hvigor-config.json5`.
 
+**The Watch D2 is a Lite Wearable** (JS/HML, FA model, 408×480 rectangular), so the ArkTS app in the repo root is not expected to run on it. `ticked-watch/` is a separate hvigor project that does target it; read `ticked-watch/README.md` before changing it. Most rules below (ArkTS, round screen, `common/*.ts`) apply to the root app only.
+
 ## Build
 
 ```bash
@@ -41,4 +43,5 @@ Requires the OpenHarmony SDK (`OHOS_BASE_SDK_HOME` or `sdk.dir` in `local.proper
 - `entry/src/main/module.json5` — permissions, device types
 - `AppScope/app.json5` — bundle name, version
 - `.github/actions/setup-harmonyos/` — shared CI environment setup
+- `ticked-watch/` — Lite Wearable event logger; no regex literals, tiny heap, pure logic in `common/eventlog.js`
 - `docs/` — architecture, development, build/release, installation, testing
